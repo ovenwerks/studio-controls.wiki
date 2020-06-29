@@ -88,10 +88,8 @@ Additionally, to facilitate routing and audio control, three more buttons are pr
 -   **Jack Buffer Size (Latency):** Set this to the desired buffer for
     Jack. The higher the buffer, the higher the latency. Finding the
     best buffer with the lowest latency to prevent Xruns is a matter of
-    to trial-and-error. In most cases, if using the
-    [PulseAudio](/community/PulseAudio)-Jack bridge (described below), a
-    higher buffer is required. Additionally, if HDMI is being used, a
-    buffer of 4096 or higher may be required.
+    to trial-and-error. In most cases, if using the PulseAudio-Jack bridge (described below), a
+    higher buffer is required. Additionally, if HDMI is being used, a buffer of 4096 or higher may be required.
 -   **Jack Periods:** This option sets how many times Jack buffers in a
     given sample. For USB audio devices, set this to 3. [Click
     Here](https://wiki.linuxaudio.org/wiki/list_of_jack_frame_period_settings_ideal_for_usb_interface)
