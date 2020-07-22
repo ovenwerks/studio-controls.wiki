@@ -1,4 +1,4 @@
-**Note: this page is still under construction as it represents a yet-to-be-released version of Studio Controls**
+**Note: this page is still under construction, new features have not yet been added to this document.**
 
 **To Do:**
 * Move images from Ubuntu Wiki to Github somehow
