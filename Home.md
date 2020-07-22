@@ -37,7 +37,7 @@ If not already installed, open a terminal and type:
 
 ### Fedora
 
-Studio Controls is installed in [Fedora Jam](https://labs.fedoraproject.org/en/jam/) by default and is available in Fedora 31 and higher. 
+Studio Controls is installed in [Fedora Jam](https://labs.fedoraproject.org/en/jam/) (33 and higher) by default and is available in Fedora 31 and higher. 
 
 To install, open a terminal and type:
 `sudo dnf install studio-controls`
